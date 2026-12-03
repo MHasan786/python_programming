@@ -9,5 +9,5 @@ for char in text:
         count_upper += 1
     elif char.islower():
         count_lower += 1
-
-print(f"Upper char in text is: {count_upper}\nLower char in text is: {count_lower}")
+count_total = count_upper + count_lower
+print(f"Upper char in text is: {count_upper}\nLower char in text is: {count_lower}\nTotal char is: {count_total}")
