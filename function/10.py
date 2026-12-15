@@ -1,0 +1,1 @@
+# Create a function that accepts multiple student details and displays them.
