@@ -1,0 +1,6 @@
+{
+    "name": "Ali Hamza",
+    "father_name": "Raza",
+    "age": 24,
+    "city": "Lahor"
+}

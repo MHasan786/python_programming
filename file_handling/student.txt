@@ -1,3 +1,7 @@
-Name: Muhammad Hasan.
-Age: 21.
-University: IUB
+11. Write five student names into a text file.
+
+stu1 = Muhammad Hasan
+stu2 = Ali Hamza
+stu3 = Usama
+stu4 = Waseem
+stu5 = Noman
