@@ -10,5 +10,8 @@ else:
 
 # 10. Create a folder named PythonProjects.
 
-folder = os.mkdir("advanced_python")
-print("Folder created!")
+folder_1 = os.mkdir("advanced_python")
+folder_2 = os.mkdir("object_oriented_programming")
+
+print("Folder_1 created!")
+print("Folder_2 created!")
