@@ -17,8 +17,8 @@ class Student(Person):
         self.id = id
         self.school_name = school_name
     def display(self):
-        super().display()
         print(f"ID: {self.id}")
+        super().display()
         print(f"School_Name: {self.school_name}")
     
 student = Student("Ali", "Usman Anwar", 21, "Male", "Jinnah School", 11)
