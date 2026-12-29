@@ -10,7 +10,7 @@ class Person:
         print(f"Father_Name: {self.father_name}")
         print(f"Age: {self.age}")
         print(f"Gender: {self.gender}")
-
+    
 class Student(Person):
     def __init__(self, name, father_name, age, gender, school_name, id):
         super().__init__(name, father_name, age, gender)
@@ -21,7 +21,7 @@ class Student(Person):
         super().display()
         print(f"School_Name: {self.school_name}")
     
-student = Student("Ali", "Usman Anwar", 21, "Male", "Jinnah School", 11)
+student = Student("Ali Noor", "Usman Anwar", 21, "Male", "Jinnah School", 11)
 student.display()
 
         
